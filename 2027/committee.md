@@ -73,7 +73,7 @@ committee:
       - name: Arjun Madhusudan
         link: https://arjunmakes.games/AboutMe.html
         institution: Dept. of Computer Science, North Carolina State University
-        email: amadhus2@ncsu.edu
+        email: arjun@ludicmethods.com
         pronouns: (he, him)
       - name: Ashish Rajpurohit
         link: https://www.linkedin.com/in/ashishsadanandrajpurohit/
@@ -210,7 +210,7 @@ The steering committee consists of the conference and general
 co-chairs of the most recent 4 years, including the chairs of the
 upcoming conference that is still being planned.
 
-For {% comment %}<!-- This doesn't work at the moment because jekyll is bugged. -->{{layout.current_year}}{% endcomment -%} 2026, this is:
+For {% comment %}<!-- This doesn't work at the moment because jekyll is bugged. -->{{layout.current_year}}{% endcomment -%} 2027, this is:
 {% for year in page.steering_committee -%}
 <!-- {{ year.year }} -->
 {%- for member in year.members %}
