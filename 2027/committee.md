@@ -13,7 +13,7 @@ committee_definition:
 
 steering_committee_definition: # List of members in the steering committee, by year
   - year: Year these people entered the steering committee
-    members: # List of 
+    members: # List of
       - Name 1
       - Name 2
 
@@ -31,8 +31,8 @@ committee:
         pronouns: (he, him)
 
   #    - name:
-  #      institution: 
-  #      email: 
+  #      institution:
+  #      email:
   #      pronouns: (she, her)
 
   - chair: Papers Chairs
@@ -48,13 +48,13 @@ committee:
         email: info@omershapira.com
         pronouns: (he, him)
 
-#  - chair: Posters Chairs
-#    members:
-#      - name: Justus Robertson
-#        link: http://justusrobertson.com
-#        institution: Rochester Institute of Technology
-#        email: jjrigm@rit.edu
-#        pronouns: (he, him)
+  - chair: Posters Chairs
+    members:
+      - name: Takahiro Harada
+        link: https://takahiroharada.github.io/
+        institution: Advanced Micro Devices, Inc.
+        email: takahiro.harada@amd.com
+        pronouns: (he, him)
 #      - name: Tomer Weiss
 #        link: https://tomerwei.github.io/
 #        institution: New Jersey Institute of Technology
@@ -80,6 +80,11 @@ committee:
         institution: Dept. of Computer Science, North Carolina State University
         email: arajpur@ncsu.edu
         pronouns: (he, him)
+      - name: Alison Mei
+        link:
+        institution: The Hong Kong Polytechnic University
+        email:
+        pronouns:
 
 #  - chair: Venue Chairs
 #    members:
@@ -172,7 +177,7 @@ steering_committee:
 ## {{ chair.chair }}
 <ul class="three-columns">
   {% for member in chair.members -%}
-  <li> 
+  <li>
 		<b class="member-name">{% if member.link %}<a href="{{ member.link }}" target="_blank">{{ member.name }}</a>{% else %}{{ member.name }}{% endif %}</b><br>
 		{% if member.institution %}{{ member.institution }}<br>{% endif %}
 		{% if member.email %}<span class="e-mail" data-e-user="{{ member.email | split: '@' | first}}" data-e-domain="{{ member.email | split: '@' | last}}">&nbsp;</span><br>{% endif %}
