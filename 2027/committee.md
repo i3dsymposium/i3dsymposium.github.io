@@ -81,10 +81,10 @@ committee:
         email: arajpur@ncsu.edu
         pronouns: (he, him)
       - name: Alison Mei
-        link:
+        link: 
         institution: The Hong Kong Polytechnic University
-        email:
-        pronouns:
+        email: yutong-alison.mei@polyu.edu.hk
+        pronouns: (she, her)
 
 #  - chair: Venue Chairs
 #    members:
