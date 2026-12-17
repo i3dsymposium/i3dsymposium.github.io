@@ -80,10 +80,10 @@ committee:
         institution: Dept. of Computer Science, North Carolina State University
         email: arajpur@ncsu.edu
         pronouns: (he, him)
-      - name: Alison Mei
-        link: 
+      - name: Yutong Alison Mei
+        link: https://alymei.homes/
         institution: The Hong Kong Polytechnic University
-        email: yutong-alison.mei@polyu.edu.hk
+        email: yutong-alison.mei@connect.polyu.hk
         pronouns: (she, her)
 
 #  - chair: Venue Chairs
