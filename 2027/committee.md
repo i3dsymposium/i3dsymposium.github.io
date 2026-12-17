@@ -29,6 +29,11 @@ committee:
         institution: New Jersey Institute of Technology
         email: przemyslaw.musialski@njit.edu
         pronouns: (he, him)
+      - name: Nora Wixom
+        link: 
+        institution: Apple
+        email: norawixom@gmail.com
+        pronouns: (she, her)
 
   #    - name:
   #      institution:
@@ -84,6 +89,14 @@ committee:
         link: https://alymei.homes/
         institution: The Hong Kong Polytechnic University
         email: yutong-alison.mei@connect.polyu.hk
+        pronouns: (she, her)
+  
+  - chair: Student Liaison Chair
+    members:
+      - name: Hridiza Roy
+        link: 
+        institution: Pixar Animation Studios
+        email: hridiza@pixar.com
         pronouns: (she, her)
 
 #  - chair: Venue Chairs
