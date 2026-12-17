@@ -32,7 +32,7 @@ committee:
       - name: Nora Wixom
         link: 
         institution: Apple
-        email: norawixom@gmail.com
+        email:
         pronouns: (she, her)
 
   #    - name:
