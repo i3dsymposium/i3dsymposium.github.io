@@ -30,9 +30,9 @@ committee:
         email: przemyslaw.musialski@njit.edu
         pronouns: (he, him)
       - name: Nora Wixom
-        link: 
-        institution: Apple
-        email:
+        link: https://www.linkedin.com/in/norawixom/
+        institution: Apple Inc.
+        email: nwixom.i3d2027@gmail.com
         pronouns: (she, her)
 
   #    - name:
