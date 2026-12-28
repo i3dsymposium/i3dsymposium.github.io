@@ -104,7 +104,7 @@ This temporary subsidized pricing will apply to all conferences scheduled for 20
     <td>PACMCGIT camera-ready deadline for accepted papers</td>
   </tr>
   <tr>
-    <td><strong>May 2027 (TBC)</strong></td>
+    <td><strong>24 - 26 May 2027</strong></td>
     <td>Conference</td>
   </tr>
 </table>
