@@ -57,7 +57,7 @@ Submissions from industry and outside of academia are welcome. Topics include, b
 
 Research papers should be in [ACM conference format](https://www.siggraph.org/learn/instructions-authors) using the ACM small trim journal size ("acmsmall"). They should contain at most sixteen (16) pages of content, including appendices but excluding references. Optional supplemental material does not count towards this limit. Videos are required for techniques involving motion or animation.
 
-There is a single track for paper submission, and authors will be asked to present a 15-20 minute talk on each accepted paper at the conference. At least one (1) author from each accepted paper must register for the conference. Papers without in-person presenters may not be published.
+There is a single track for paper submission, and authors will be asked to present a 15-20 minute talk on each accepted paper at the conference. At least one (1) author from each accepted paper must register for the conference. *If no author can attend in person, the paper is not guaranteed a slot in the program. Exceptions are made only at the program committee's discretion.*
 
 Papers must be submitted anonymously and will be evaluated by double-blind peer review from an international paper committee of published authors and tertiary reviewers. There is no rebuttal process. The submission system link is: [https://easychair.org/conferences/?conf=i3d27](https://easychair.org/conferences/?conf=i3d27)
 
@@ -66,6 +66,10 @@ Papers go through a two-round review process. If papers are accepted after the f
 By submitting your article to an ACM Publication, you are hereby acknowledging that you and your co-authors are subject to all [ACM Publications Policies](https://www.acm.org/publications/policies), including ACM's new [Publications Policy on Research Involving Human Participants and Subjects](https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects). Alleged violations of this policy or any ACM Publications Policy will be investigated by ACM and may result in a full retraction of your paper, in addition to other potential penalties, as per ACM Publications Policy.
 
 Please ensure that you and your co-authors obtain an [ORCID](https://orcid.org/) ID, so you can complete the publishing process for your accepted paper. ACM has been involved in ORCID from the start and we have recently made a commitment to collect ORCID IDs from all of our published authors. We are committed to improving author discoverability, ensuring proper attribution, and contributing to ongoing community efforts around name normalization; your ORCID ID will help in these efforts.
+
+## AI Usage Policy
+
+Generative AI is capable of advancing science, and we encourage authors to use it that way: more articulate claims, better literature reviews, formal proofs, better rendered media. It also raises the bar on provability, so papers are judged strongly on long-lasting contribution, presentation, narrative, and clarity — a paper a competent reader cannot follow fails on clarity however it was produced. Substantive AI use is disclosed in a statement at the end of the paper (ICML 2027 model); authors carry full accountability under ACM academic integrity policies. Reviews are conducted and decided by humans; we reserve the right to use AI to check claims as part of review assistance. Any attempt at prompt injection in a submission will result in desk rejection.
 
 ## Open access publishing model for ACM Conferences
 
@@ -115,5 +119,5 @@ All questions about paper submissions should be emailed to [papers@i3dsymposium.
 Zackary P. T. Sin and Omer Shapira\
 Papers Co-Chairs I3D 2027
 
-*Last updated 27 of November, 2026*
+*Last updated 30 of December, 2026*
 

@@ -90,11 +90,11 @@ committee:
         institution: The Hong Kong Polytechnic University
         email: yutong-alison.mei@connect.polyu.hk
         pronouns: (she, her)
-  
+
   - chair: Student Liaison Chair
     members:
       - name: Hridiza Roy
-        link: 
+        link: https://www.linkedin.com/in/hridiza
         institution: Pixar Animation Studios
         email: hridiza@pixar.com
         pronouns: (she, her)
